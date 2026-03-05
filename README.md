@@ -105,8 +105,10 @@ rust-learning/
 - `tokio` - 异步运行时
 - `thiserror` - 错误处理
 - `anyhow` - 错误处理
-- ` 迭代器工具itertools` -
+- `itertools` - 迭代器工具
 
 ## 许可证
+
+MIT License，详见 [LICENSE](LICENSE) 文件
 
 MIT License
