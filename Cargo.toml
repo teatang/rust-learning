@@ -1,0 +1,18 @@
+[package]
+name = "rust-learning"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# 异步运行时
+tokio = { version = "1", features = ["full"] }
+# 错误处理
+thiserror = "2"
+anyhow = "1"
+# 迭代器工具
+itertools = "0.14"
+
+[dev-dependencies]
+# 测试
+[profile.release]
+opt-level = 3
